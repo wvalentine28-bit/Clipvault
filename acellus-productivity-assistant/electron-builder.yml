@@ -1,0 +1,27 @@
+appId: com.acellusassistant.app
+productName: Acellus Productivity Assistant
+copyright: Copyright © 2026 Acellus Productivity Assistant Contributors
+asar: true
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - package.json
+mac:
+  category: public.app-category.education
+  target:
+    - target: dmg
+      arch: [x64, arm64]
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+linux:
+  target:
+    - target: AppImage
+      arch: [x64]
+  category: Education
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
