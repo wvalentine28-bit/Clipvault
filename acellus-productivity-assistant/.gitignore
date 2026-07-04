@@ -1,0 +1,14 @@
+node_modules
+dist
+release
+*.log
+.DS_Store
+.env
+.env.local
+coverage
+playwright-report
+test-results
+data/*.sqlite3
+data/*.sqlite3-journal
+data/*.sqlite3-wal
+data/*.sqlite3-shm
